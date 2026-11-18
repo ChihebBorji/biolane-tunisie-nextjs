@@ -1,0 +1,408 @@
+[
+  {
+    "id": "BAHL350EXP",
+    "slug": "bahl350exp",
+    "nom": "Huile lavante protectrice",
+    "univers": "atopique",
+    "images": [
+      {
+        "url": "/produits/bahl350exp-1.png",
+        "source_name": "BAHL350EXP_HUILE LAVANTE PROTECTRICE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BSH250DPEXP",
+    "slug": "bsh250dpexp",
+    "nom": "Soin hydratant dermo-pédiatrie",
+    "univers": "atopique",
+    "images": [
+      {
+        "url": "/produits/bsh250dpexp-1.png",
+        "source_name": "BSH250DPEXP_SOIN HYDRATANT DP.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "TOPILANE",
+    "slug": "topilane",
+    "nom": "Topilane",
+    "univers": "atopique",
+    "images": [
+      {
+        "url": "/produits/topilane-1.jpeg",
+        "source_name": "BIOANE TOPILANE.jpeg",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BGLC750EXP",
+    "slug": "bglc750exp",
+    "nom": "Gel lavant corps et cheveux avec bague",
+    "univers": "bain",
+    "images": [
+      {
+        "url": "/produits/bglc750exp-2.png",
+        "source_name": "BGLC750EXP_GEL LAVANT.png",
+        "variante_promotionnelle": false
+      },
+      {
+        "url": "/produits/bglc750exp-1.png",
+        "source_name": "BGLC750EXP_GEL LAVANT+BAGUE.png",
+        "variante_promotionnelle": true
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BSDEXP",
+    "slug": "bsdexp",
+    "nom": "Savon doux surgras",
+    "univers": "bain",
+    "images": [
+      {
+        "url": "/produits/bsdexp-1.png",
+        "source_name": "BSDEXP_SAVON DOUX_FACE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BSHD200EXP",
+    "slug": "bshd200exp",
+    "nom": "Shampooing douceur",
+    "univers": "bain",
+    "images": [
+      {
+        "url": "/produits/bshd200exp-1.png",
+        "source_name": "BSHD200EXP_SHAMPOOING DOUCEUR.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BSHD350EXP",
+    "slug": "bshd350exp",
+    "nom": "Shampooing douceur avec bague",
+    "univers": "bain",
+    "images": [
+      {
+        "url": "/produits/bshd350exp-1.png",
+        "source_name": "BSHD350EXP_SHAMPOOING DOUCEUR+BAGUE.png",
+        "variante_promotionnelle": true
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BKESDEXP",
+    "slug": "bkesdexp",
+    "nom": "Shampooing démêlant",
+    "univers": "bain",
+    "images": [
+      {
+        "url": "/produits/bkesdexp-1.png",
+        "source_name": "BKESDEXP_SHAMPOOING DEMELANT (2).png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BBCB40",
+    "slug": "bbcb40",
+    "nom": "Cicabébé",
+    "univers": "soin",
+    "images": [
+      {
+        "url": "/produits/bbcb40-1.png",
+        "source_name": "BBCB40_CICABEBE ETUI.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BCH100EXP",
+    "slug": "bch100exp",
+    "nom": "Crème nourrissante hydratante",
+    "univers": "soin",
+    "images": [
+      {
+        "url": "/produits/bch100exp-1.png",
+        "source_name": "BCH100EXP_CREME NOURRISSANTE HYDRATANTE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BHA75EXP",
+    "slug": "bha75exp",
+    "nom": "Huile amande douce",
+    "univers": "soin",
+    "images": [
+      {
+        "url": "/produits/bha75exp-1.png",
+        "source_name": "BHA75EXP_HUILE AMANDE DOUCE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BLC350EXP",
+    "slug": "blc350exp",
+    "nom": "Lait corps hydratant",
+    "univers": "soin",
+    "images": [
+      {
+        "url": "/produits/blc350exp-1.png",
+        "source_name": "BLC350EXP_LAIT CORPS.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BETB150",
+    "slug": "betb150",
+    "nom": "Brume eau thermale",
+    "univers": "toilette",
+    "images": [
+      {
+        "url": "/produits/betb150-1.png",
+        "source_name": "BETB150_BRUME EAU THERMALE (1).png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BEP350SEXP",
+    "slug": "bep350sexp",
+    "nom": "Eau Pure H2O 350 avec bague",
+    "univers": "toilette",
+    "images": [
+      {
+        "url": "/produits/bep350sexp-2.png",
+        "source_name": "BEP350SEXP_EAU PURE.png",
+        "variante_promotionnelle": false
+      },
+      {
+        "url": "/produits/bep350sexp-1.png",
+        "source_name": "BEP350SEXP_EAU PURE+BAGUE.png",
+        "variante_promotionnelle": true
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BEP750",
+    "slug": "bep750",
+    "nom": "Eau Pure H2O 750",
+    "univers": "toilette",
+    "images": [
+      {
+        "url": "/produits/bep750-1.png",
+        "source_name": "BEP750_EAU PURE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BETF200EXP",
+    "slug": "betf200exp",
+    "nom": "Eau de toilette fraîcheur",
+    "univers": "toilette",
+    "images": [
+      {
+        "url": "/produits/betf200exp-1.png",
+        "source_name": "BETF200EXP_EAU DE TOILETTE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BGC100",
+    "slug": "bgc100",
+    "nom": "Gel coiffant",
+    "univers": "toilette",
+    "images": [
+      {
+        "url": "/produits/bgc100-1.png",
+        "source_name": "BGC100_GEL COIFFANT.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BLH2072",
+    "slug": "blh2072",
+    "nom": "Lingettes H2O",
+    "univers": "toilette",
+    "images": [
+      {
+        "url": "/produits/blh2072-1.png",
+        "source_name": "BLH2072_LINGETTES_H2O.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BCC100APAC",
+    "slug": "bcc100apac",
+    "nom": "Crème change 100",
+    "univers": "change",
+    "images": [
+      {
+        "url": "/produits/bcc100apac-1.png",
+        "source_name": "BCC100APAC_CREME CHANGE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BCC50EXP",
+    "slug": "bcc50exp",
+    "nom": "Crème change 50",
+    "univers": "change",
+    "images": [
+      {
+        "url": "/produits/bcc50exp-1.png",
+        "source_name": "BCC50EXP_CREME-CHANGE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BL300",
+    "slug": "bl300",
+    "nom": "Liniment",
+    "univers": "change",
+    "images": [
+      {
+        "url": "/produits/bl300-1.png",
+        "source_name": "BL300_LINIMENT.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  },
+  {
+    "id": "BTLEXP",
+    "slug": "btlexp",
+    "nom": "Talc liquide",
+    "univers": "change",
+    "images": [
+      {
+        "url": "/produits/btlexp-1.png",
+        "source_name": "BTLEXP_TALC LIQUIDE.png",
+        "variante_promotionnelle": false
+      }
+    ],
+    "source": "packshots 2026",
+    "statut": "a_valider",
+    "format": "",
+    "description": "",
+    "mise_en_avant": false
+  }
+]

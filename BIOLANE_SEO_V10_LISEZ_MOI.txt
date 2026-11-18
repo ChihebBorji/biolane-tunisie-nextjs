@@ -1,0 +1,29 @@
+BIOLANE SEO V10 — SÉCURITÉ AVANT PUBLICATION
+
+1) Démarrer Next.js et vérifier :
+   http://localhost:3000/robots.txt
+   http://localhost:3000/sitemap.xml
+   http://localhost:3000/
+
+2) Tant que BIOLANE_SEO_READY n'est pas explicitement 'true',
+   robots.txt interdit l'exploration et sitemap.xml est vide.
+   La balise meta robots contient noindex,nofollow.
+
+3) Au lancement officiel uniquement, après validation des pages, produits,
+   informations légales et domaine, configurer dans l'hébergement :
+   BIOLANE_SITE_URL=https://biolanetunisie.tn
+   BIOLANE_SEO_READY=true
+   et redéployer en NODE_ENV=production.
+
+4) Le sitemap volontairement prudent ne contient PAS les produits,
+   le catalogue encore provisoire ni les fiches de démonstration.
+   Une phase ultérieure ajoutera les URLs des produits validés.
+
+5) robots.txt n'est pas une protection d'accès : les URL tests doivent rester
+   indisponibles en production (déjà prévu dans les modes preview).
+
+6) Si une variable a été modifiée dans .env.local, redémarrer npm run dev.
+   Ne pas renseigner BIOLANE_SEO_READY=true pendant les tests.
+
+7) Le script sauvegarde les fichiers modifiés. Il ne modifie ni WordPress,
+   ni les images, ni les fiches commerciales.

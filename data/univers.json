@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "atopique",
+    "nom": "Peaux à tendance atopique",
+    "couleur": "#063E60",
+    "fond": "#E7F0F6"
+  },
+  {
+    "slug": "bain",
+    "nom": "Le Bain",
+    "couleur": "#7BAED1",
+    "fond": "#E6F3FB"
+  },
+  {
+    "slug": "soin",
+    "nom": "Soin",
+    "couleur": "#55B7B3",
+    "fond": "#DDF4F1"
+  },
+  {
+    "slug": "toilette",
+    "nom": "Toilette",
+    "couleur": "#E99283",
+    "fond": "#FCEAE6"
+  },
+  {
+    "slug": "change",
+    "nom": "Le Change",
+    "couleur": "#F8D950",
+    "fond": "#FFF7CE"
+  }
+]
