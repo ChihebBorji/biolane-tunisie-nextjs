@@ -1,0 +1,23 @@
+﻿# Local smoke-test only. Do NOT use this as a public reverse proxy configuration.
+name: biolane-local
+services:
+  nextjs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: biolane-nextjs:local
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3100:3000"
+    environment:
+      NODE_ENV: production
+      BIOLANE_SEO_READY: "false"
+      BIOLANE_SITE_URL: "http://localhost:3000"
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s
