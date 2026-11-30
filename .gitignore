@@ -1,4 +1,4 @@
-﻿# Dependencies
+# Dependencies
 /node_modules/
 
 # Next.js
@@ -24,3 +24,15 @@ yarn-error.log*
 *.backup-*
 *.bak
 *.backup-*
+
+# TypeScript incremental build
+*.tsbuildinfo
+
+# Generated Prisma Client
+/src/generated/prisma/
+/storage/biolane-admin-media/
+
+/storage/biolane-admin-branding/
+
+# BIOLANE_V24_42G - Fichiers prives du CMS
+/storage/

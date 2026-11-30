@@ -1,4 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
+import {
+  partnerDatabaseIntakeEnabled,
+  saveValidatedPartnerRequest,
+} from "@/lib/partner-request-intake";
 
 export const runtime = "nodejs";
 
@@ -68,6 +72,51 @@ export async function POST(request: NextRequest) {
   }
   data.telephone = "+216" + national;
 
+  // Mode PostgreSQL explicitement active uniquement.
+  // Ce chemin n'envoie aucun e-mail Resend.
+  if (partnerDatabaseIntakeEnabled()) {
+    const ip =
+      request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+      "local";
+
+    const now = Date.now();
+    const rate = limit.get(ip);
+
+    if (rate && rate.reset > now && rate.count >= 3) {
+      return NextResponse.json(
+        { message: "Trop de demandes. Réessayez plus tard." },
+        { status: 429 }
+      );
+    }
+
+    if (!rate || rate.reset <= now) {
+      limit.set(ip, {
+        count: 1,
+        reset: now + 60 * 60 * 1000,
+      });
+    } else {
+      rate.count += 1;
+    }
+
+    try {
+      await saveValidatedPartnerRequest(data);
+
+      return NextResponse.json(
+        { ok: true },
+        { status: 200 }
+      );
+    } catch {
+      console.error("Enregistrement partenaire indisponible.");
+
+      return NextResponse.json(
+        {
+          message:
+            "La demande n'a pas pu être enregistrée. Réessayez plus tard.",
+        },
+        { status: 503 }
+      );
+    }
+  }
   // Aucun envoi avant la configuration d'une adresse professionnelle approuvée.
   const key = process.env.RESEND_API_KEY;
   const destination = process.env.PARTNERSHIP_TO_EMAIL;

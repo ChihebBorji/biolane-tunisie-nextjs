@@ -1,0 +1,210 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum ProductStatus {
+  BROUILLON  @map("brouillon")
+  A_VALIDER  @map("a_valider")
+  PUBLIE     @map("publie")
+}
+
+model Universe {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  name      String
+  products  Product[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Product {
+  id          String        @id
+  slug        String        @unique
+  barcode     String?       @unique
+  name        String
+  description String?
+  format      String?
+  source      String?
+  status      ProductStatus @default(A_VALIDER)
+  featured    Boolean       @default(false)
+
+  universeId  String
+  universe    Universe      @relation(fields: [universeId], references: [id], onDelete: Restrict)
+
+  images      ProductImage[]
+
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  @@index([status])
+  @@index([universeId])
+}
+
+model ProductImage {
+  id        String   @id @default(cuid())
+  productId String
+  path      String
+  position  Int      @default(0)
+  sourceName String?  @map("source_name")
+  promotionalVariant Boolean @default(false) @map("variante_promotionnelle")
+  alt       String?
+
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Restrict)
+
+  createdAt DateTime @default(now())
+
+  @@index([productId, position])
+}
+
+enum ContentStatus {
+  BROUILLON
+  A_VALIDER
+  PUBLIE
+}
+
+model Banner {
+  id          String        @id @default(cuid())
+  title       String
+  imagePath   String?
+  altText     String?
+  targetUrl   String?
+  placement   String        @default("accueil")
+  position    Int           @default(0)
+  status      ContentStatus @default(BROUILLON)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  @@index([placement, status, position])
+}
+
+model Announcement {
+  id          String        @id @default(cuid())
+  slug        String        @unique
+  title       String
+  summary     String?
+  content     String
+  imagePath   String?
+  startsAt    DateTime?
+  endsAt      DateTime?
+  status      ContentStatus @default(BROUILLON)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  @@index([status, createdAt])
+}
+
+model Advice {
+  id             String        @id @default(cuid())
+  slug           String        @unique
+  title          String
+  excerpt        String?
+  content        String
+  coverImagePath String?
+  category       String?
+  status         ContentStatus @default(BROUILLON)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+
+  @@index([status, createdAt])
+}
+
+enum PartnerRequestStatus {
+  NOUVELLE
+  EN_COURS
+  ACCEPTEE
+  REFUSEE
+}
+
+model PartnerRequest {
+  id            String               @id @default(cuid())
+  type          String
+  etablissement String
+  responsable   String
+  ville         String
+  gouvernorat   String
+  telephone     String
+  email         String
+  message       String?
+  status        PartnerRequestStatus @default(NOUVELLE)
+  internalNotes String?
+  consentedAt   DateTime
+  createdAt     DateTime             @default(now())
+  updatedAt     DateTime             @updatedAt
+
+  @@index([status, createdAt])
+  @@index([gouvernorat, createdAt])
+}
+
+enum AdminRole {
+  ADMIN
+  EDITEUR
+  CONSULTATION
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  name         String
+  passwordHash String
+  role         AdminRole @default(CONSULTATION)
+  isActive     Boolean   @default(false)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([role, isActive])
+}
+
+model AdminSettings {
+  id            String   @id
+  companyName   String   @default("Biolane Tunisie")
+  contactEmail  String?
+  contactPhone  String?
+  internalNotes String?
+
+  b2bLogoPath   String?
+  b2bIconPath   String?
+  adminLogoPath String?
+  adminIconPath String?
+
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+model AdminAuditLog {
+  id          String    @id @default(cuid())
+
+  // Identite conservee meme si le compte est retire.
+  actorId     String
+  actorEmail  String
+  actorRole   AdminRole
+
+  // Operation et element concerne.
+  action      String
+  entityType  String
+  entityId    String?
+
+  // Donnees limitees aux champs autorises.
+  // Jamais de mot de passe, jeton ou secret.
+  details     Json?
+
+  createdAt   DateTime  @default(now())
+
+  @@index([createdAt])
+  @@index([actorId, createdAt])
+  @@index([entityType, entityId])
+}
+
+// BIOLANE_ADMIN_PROFILE_V24_40C
+// Profil personnel, separe de l'authentification.
+model AdminProfile {
+  actorId              String   @id
+  displayName          String?
+  avatarFilename       String?
+  passwordHashOverride String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}

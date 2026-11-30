@@ -452,3 +452,40 @@ img, svg { max-width: 100%; }
   .biolane-wp-preview-card { transition: none; }
   .biolane-wp-preview-card:hover { transform: none; }
 }
+
+/* BIOLANE_PRODUCT_UNIVERSE_V24_42D */
+/* Fond pastel et cercle associes a l'univers de chaque produit. */
+.product-card.biolane-universe-product {
+  overflow: hidden;
+}
+
+.product-card.biolane-universe-product .product-image {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: transparent;
+}
+
+.product-card.biolane-universe-product .biolane-product-universe-round {
+  position: absolute;
+  top: -15%;
+  right: -10%;
+  width: 78%;
+  aspect-ratio: 1;
+  border-radius: 55% 45% 60% 40%;
+  transform: rotate(20deg);
+  opacity: 0.30;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.product-card.biolane-universe-product .product-image img {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card.biolane-universe-product {
+    transition: none;
+  }
+}

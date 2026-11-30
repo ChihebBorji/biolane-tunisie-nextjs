@@ -1,4 +1,4 @@
-﻿.git
+.git
 .github
 .next
 node_modules
@@ -16,3 +16,9 @@ Dockerfile*
 docker-compose*.yml
 docker-compose*.yaml
 README*
+
+# Generated Prisma Client
+/src/generated/prisma/
+
+# BIOLANE_V24_42J - Private CMS storage
+/storage/
